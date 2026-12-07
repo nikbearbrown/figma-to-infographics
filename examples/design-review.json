@@ -1,0 +1,11 @@
+{
+  "layout": "process",
+  "title": "Find the link before calling it fixed",
+  "takeaway": "A clearer label only helps if people can use it without a hint.",
+  "source": "Illustrative workflow based on the COE AI workshop exercise. No usability results are claimed.",
+  "items": [
+    {"label": "Pick one real task", "detail": "A new instructor needs to locate the official university AI policy."},
+    {"label": "Give a reader both routes", "detail": "Compare the original and one redesign. Watch where they look first."},
+    {"label": "Fix and retest", "detail": "Change one label or location. Ask a fresh reader to try it without help."}
+  ]
+}

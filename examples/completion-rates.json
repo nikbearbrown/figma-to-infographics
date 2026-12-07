@@ -1,0 +1,24 @@
+{
+  "layout": "rate",
+  "title": "Higher rate, fewer completions",
+  "takeaway": "Workshop A had the higher completion rate. Workshop B had more completions.",
+  "source": "Synthetic workshop exercise, fixture version dated 2026-12-06, not an event date.",
+  "items": [
+    {
+      "label": "Workshop A",
+      "numerator": 18,
+      "denominator": 20,
+      "detail": "18 completed out of 20 starts."
+    },
+    {
+      "label": "Workshop B",
+      "numerator": 24,
+      "denominator": 48,
+      "detail": "24 completed out of 48 starts."
+    }
+  ],
+  "audience": "Faculty workshop participants",
+  "question": "Which group had more completions, and which had a higher rate?",
+  "primary_outcome": "accuracy",
+  "source_date": "2026-12-06"
+}

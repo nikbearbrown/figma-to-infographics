@@ -1,0 +1,10 @@
+{
+  "layout": "comparison",
+  "title": "Pick the workflow by the output you need",
+  "takeaway": "An editable page and an interactive prototype answer different questions.",
+  "source": "Illustrative comparison for the Figma workshop. Confirm tool access in your account.",
+  "items": [
+    {"label": "Edit a layout", "detail": "Review the hierarchy and wording in a Figma frame. Test whether a reader spots the link."},
+    {"label": "Try a prototype", "detail": "Follow the link through a sample interaction. Test what happens when the next step fails."}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "layout": "timeline",
+  "title": "A revision needs a before and after",
+  "takeaway": "Record when the change happened and what a fresh reader could actually do.",
+  "source": "Synthetic classroom sequence. Horizontal and vertical distances do not encode elapsed time.",
+  "items": [
+    {"date": "Dec 1", "label": "Original layout", "detail": "The policy link is listed under important documents."},
+    {"date": "Dec 2", "label": "Revision", "detail": "Keep the destination but move the label to the main action list."},
+    {"date": "Dec 5", "label": "Fresh check", "detail": "Ask a new reader to find the policy without telling them where to look."}
+  ]
+}
